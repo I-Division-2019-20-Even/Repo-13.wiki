@@ -26,3 +26,10 @@ Here a disc holder is used to keep the discs, a stepper motor drags the disc in 
 |2|DC motor|electrical machine which converts electrical energy into mechanical energy Chassiswww.electronics-tutorials.com|www.electronics-tutorials.com|
 |3|Stepper motors|Motors with a special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor.|www.freetronics.com|
 |4|Circuit Board|Base plate insulating material separated from the conductive copper foil surface layer.|www.techopedia.com|
+### 5. Reference
+*  Kathleen  Baumback  (2010  ),The  Aerodynamics  of  Frisbee Flight,  Undergraduate  Journal  of  Mathematical  Modeling: One + Two: Vol. 3: Iss. 1, Article 19. 
+* V.R.Morrison  (2005),The  Physics  of  Frisbees,  Physics Department, Mount Allison University, Electronic Journal of Classical Mechanics and Relativity, Mount Allison University Sackville, NB Canada E4L 1E6 
+ * Abhijit  Mahapatra,  Avik  Chatterjee,  
+Shibendu  Shekhar  Roy (2009),  Modeling  and  Simulation  of  a  Ball  Throwing Machine,  14th  National  Conference  on  Machines  and Mechanisms (NaCoMM09), pp 401-404. 
+* Jonathan  R.  Potts  &  William  J.  Crowthert  (2002),  Frisbee Aerodynamics,    American  Institute  of  Aeronautics  and Astronautics,  Fluid  Mechanics  Research  Group,  School  of Engineering,  University  of Manchester,  U.K.  , AIAA-2002-315. 
+* Sarah  Ann  Hummel (2003),  Frisbee  Flight  Simulation  and Throw  Biomechanic,  THESIS  Submitted  in  partial satisfaction of  the requirements for  the degree  of   Master
