@@ -12,3 +12,5 @@ Here a disc holder is used to keep the discs, a stepper motor drags the disc in 
 ## 2.Existing solutions
 ![iname](![maxresdefault](https://user-images.githubusercontent.com/54491482/72901601-152a6780-3d50-11ea-9d66-1b3ef6fa5ff0.jpg))
 **Existing disc throwing machine**
+### 3. Have you gone through DIY projects?
+1. https://www.youtube.com/watch?v=mCn-YSVi3-A
