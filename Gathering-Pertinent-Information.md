@@ -24,7 +24,5 @@ Here a disc holder is used to keep the discs, a stepper motor drags the disc in 
 |-----|-----|-----|-----|
 |1|Arduino mega|Arduino is an open source microcontroller which can be programmed|www.forum.arduino.cc|
 |2|DC motor|electrical machine which converts electrical energy into mechanical energy Chassiswww.electronics-tutorials.com|www.electronics-tutorials.com|
-|3|Servo motor|A servo motor is a actuator that allows for precise control of angular or linear position, velocity and acceleration|www.freetronics.com.|
-|4|Stepper motors|Motors with a special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor.|www.freetronics.com|
-|5|Stepper motor driver ULN2003|to drive high current loads using digital logic circuits like arduino|www.theengineeringprojects.com|
-|6|Circuit Board|Base plate insulating material separated from the conductive copper foil surface layer.|www.techopedia.com|
+|3|Stepper motors|Motors with a special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor.|www.freetronics.com|
+|4|Circuit Board|Base plate insulating material separated from the conductive copper foil surface layer.|www.techopedia.com|
