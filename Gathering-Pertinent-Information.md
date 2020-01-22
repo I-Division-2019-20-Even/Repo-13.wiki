@@ -10,7 +10,7 @@ It can be used in play school, by dog trainers and by the athletes.<br />In orde
 ### Basic mechanism
 Here a disc holder is used to keep the discs, a stepper motor drags the disc in the track where it comes in contact with a high speed rotating motor which helps in launching the discs at very high speed. We can adjust the angle of the launching pad as desired. The friction between the disc and the track is high so that the disc will not slide along the track but must instead roll.
 ## 2.Existing solutions
-![existing](![maxresdefault (1)](https://user-images.githubusercontent.com/54491482/72906886-eebcfa00-3d58-11ea-9a7b-75f0bc6f84ad.jpg))
+![maxresdefault (1)](https://user-images.githubusercontent.com/54491482/72906886-eebcfa00-3d58-11ea-9a7b-75f0bc6f84ad.jpg)
 **Existing disc throwing machine**
 ### 3. Have you gone through DIY projects?
 * **Videos**
