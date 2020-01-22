@@ -10,7 +10,13 @@ It can be used in play school, by dog trainers and by the athletes.<br />In orde
 ### Basic mechanism
 Here a disc holder is used to keep the discs, a stepper motor drags the disc in the track where it comes in contact with a high speed rotating motor which helps in launching the discs at very high speed. We can adjust the angle of the launching pad as desired. The friction between the disc and the track is high so that the disc will not slide along the track but must instead roll.
 ## 2.Existing solutions
-![iname](![maxresdefault](https://user-images.githubusercontent.com/54491482/72901601-152a6780-3d50-11ea-9d66-1b3ef6fa5ff0.jpg))
+![existing](![maxresdefault](https://user-images.githubusercontent.com/54491482/72906096-abae5700-3d57-11ea-913e-5a8f6533d118.jpg))
 **Existing disc throwing machine**
 ### 3. Have you gone through DIY projects?
+* **Videos**
 1. https://www.youtube.com/watch?v=mCn-YSVi3-A
+2. https://www.youtube.com/watch?v=VvoXtFS03Lw
+* **Links**
+1. https://www.instructables.com/id/Disc-Throwing-Machine/
+2. https://blog.arduino.cc/2016/07/07/creating-an-automatic-targeting-frisbee-launcher-with-arduino/
+
